@@ -82,16 +82,38 @@ img {
 body.subpage {
   background-color: #ffffff;
   background-image: url("images/Background.png");
-  background-size: 100% 200px;
+  background-size: 100% 250px;
   background-position: top center;
   background-repeat: no-repeat;
   background-attachment: scroll;
 }
 
 body.subpage .title {
-  margin-top: 2rem;
+  margin-top: 3rem;
 }
 
 body.subpage .subtitle {
   margin-bottom: 5rem;
+}
+
+p {
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  color: #6E6E6E;
+  text-align: center;
+  font-size: clamp(18px, 2.6vw, 24px);
+  margin-left: 50px;
+  margin-right: 50px;
+  margin-bottom: 50px
+}
+
+.video-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.video-container iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 8px;
 }
