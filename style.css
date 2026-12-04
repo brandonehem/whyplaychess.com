@@ -129,3 +129,14 @@ body.subpage .subtitle {
   border: none;
   border-radius: 8px;
 }
+
+.footer {
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  color: #6E6E6E;
+  text-align: center;
+  font-size: clamp(8px, 2vw, 24px);
+  margin-left: 50px;
+  margin-right: 50px;
+  margin-bottom: 25px;
+  margin-top: 50px
+}
