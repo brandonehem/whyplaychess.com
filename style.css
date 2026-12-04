@@ -82,14 +82,14 @@ img {
 body.subpage {
   background-color: #ffffff;
   background-image: url("images/Background.png");
-  background-size: 100% 380px;
+  background-size: 100% 200px;
   background-position: top center;
   background-repeat: no-repeat;
   background-attachment: scroll;
 }
 
 body.subpage .title {
-  margin-top: 4.5rem;
+  margin-top: 2rem;
 }
 
 body.subpage .subtitle {
