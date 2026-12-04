@@ -107,6 +107,17 @@ body.subpage .subtitle {
   margin-top: 100px;
 }
 
+.paragraph-home {
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  color: white;
+  text-align: center;
+  font-size: clamp(18px, 2.6vw, 24px);
+  margin-left: 150px;
+  margin-right: 150px;
+  margin-bottom: 50px;
+  margin-top: 100px;
+}
+
 .video-container {
   max-width: 800px;
   margin: 0 auto;
