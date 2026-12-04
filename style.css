@@ -10,28 +10,26 @@ body {
   align-items: center;
   font-family: 'Poppins', Arial, Helvetica, sans-serif;
   color: #ffffff;
+  background-color: #ffffff;
   background-image: url("images/Background.png");
-  background-size: cover;
-  background-position: center;
+  background-size: 100% auto;
+  background-position: top center;
   background-repeat: no-repeat;
-  background-attachment: fixed;
 }
 
-/* Wide frosted glass navbar matching Figma */
 .navbar {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 82vw;
-  max-width: 1200px;
-  padding: 1.5rem 2rem;
-  background: rgba(255, 255, 255, 0.14);
+  width: 80vw;
+  max-width: 1150px;
+  padding: 1.15rem 2rem;
+  background: rgba(255, 255, 255, 0.16);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-radius: 0 0 20px 20px;
+  border-radius: 0 0 18px 18px;
 }
 
-/* Evenly spaced navigation list */
 .nav-links {
   list-style: none;
   display: flex;
@@ -42,11 +40,10 @@ body {
   padding: 0;
 }
 
-/* Individual links */
 .nav-links a {
-  color: rgba(255, 255, 255, 0.92);
+  color: rgba(255, 255, 255, 0.95);
   text-decoration: none;
-  font-size: clamp(14px, 1.15vw, 18px);
+  font-size: clamp(14px, 1.1vw, 17px);
   font-weight: 500;
   letter-spacing: 0.01em;
   transition: color 0.25s ease;
@@ -56,30 +53,19 @@ body {
   color: #ffffff;
 }
 
-/* Hero Typography */
 h1.title {
-  font-size: clamp(28px, 3.6vw, 54px);
+  font-size: clamp(28px, 3.4vw, 50px);
   font-weight: 700;
   text-align: center;
-  margin-top: 9vh;
-  margin-bottom: 0.6rem;
+  margin-top: 6vh;
+  margin-bottom: 0.5rem;
   letter-spacing: -0.01em;
 }
 
 p.subtitle {
-  font-size: clamp(16px, 1.5vw, 24px);
+  font-size: clamp(16px, 1.4vw, 22px);
   font-weight: 600;
   text-align: center;
-  color: rgba(255, 255, 255, 0.92);
+  color: rgba(255, 255, 255, 0.95);
   margin-top: 0;
-  margin-bottom: 6vh;
-}
-
-/* Device Frame Graphic flush to bottom */
-img {
-  width: 82vw;
-  max-width: 1200px;
-  margin-top: auto;
-  height: auto;
-  display: block;
 }
