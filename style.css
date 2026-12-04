@@ -61,7 +61,7 @@ body {
   letter-spacing: -0.01em;
 }
 
-p.subtitle {
+.subtitle {
   font-size: clamp(16px, 1.5vw, 24px);
   font-weight: 600;
   text-align: center;
